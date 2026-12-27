@@ -1,0 +1,12 @@
+__pycache__/
+# after running the .py file a bytecode file is created. This file contains machine code and makes sure the bytecode is loaded faster next time
+
+*.py[cod] 
+# still compiled stuff 
+
+*.egg-info/
+# mypwn.egg-info/ contains package metadata (extra info and stuff). no need to show it
+
+build/
+dist/
+

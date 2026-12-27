@@ -1,0 +1,10 @@
+[build-system]
+requires = ["setuptools"]               # Tool pip uses to package your folder
+build-backend = "setuptools.build_meta" # Entry point pip calls during install
+
+[project]
+name = "mypwn"                          # Package name shown in `pip list`
+version = "0.1.0"
+description = "Personal binary exploitation library"
+requires-python = ">=3.10"
+
