@@ -1,12 +1,12 @@
-# my_pwn
+# mypwn
 pwntools clone
 
 # Project Structure
 
 ```text
-my-pwn/
+mypwn/
 ├─pyproject.toml -> Build instructions for pip 
-└─my-pwn/
+└─mypwn/
   ├── __init__.py     -> When importing python searches for __init__.py and runs it first 
   ├── packaging.py    -> Module 1
   └── process.py      -> Module 2
